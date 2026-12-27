@@ -141,6 +141,12 @@ Analitik nəticələrin vizuallaşdırılması və biznes göstəricilərinin in
 | 5. Delivery & Logistics Operations | Çatdırılma və əməliyyat göstəriciləri |
 | 6. Logistics Cost Optimization | Xərc amilləri və optimallaşdırma imkanları |
 
+### Dashboard-a baxış
+
+📄 [Power BI Dashboard-u PDF formatında aç](PowerBI/OBA_Logistics_Dashboard.pdf)
+
+İnteraktiv dashboard faylı: `PowerBI` qovluğundakı `.pbix` faylı.
+
 ---
 
 ## 8. Dataset haqqında
