@@ -60,10 +60,14 @@ OBA-Logistics-Analytics/
 │   └── OBA_Logistika_SQL_Portfolio.sql
 │
 ├── PowerBI/
-│   └── OBA_Logistika_PowerBI_Portfolio.pbix
+│   ├── OBA_Logistika_PowerBI_Portfolio.pbix
+│   └── OBA_Logistika_Dashboard.pdf
+|
+├── Presentation/
+│   ├── OBA_Logistika_Analytics.pptx
+│   └── OBA_Logistika_Analytics.pdf
 │
 └── README.md
-```
 
 ---
 
@@ -141,9 +145,15 @@ Analitik nəticələrin vizuallaşdırılması və biznes göstəricilərinin in
 | 5. Delivery & Logistics Operations | Çatdırılma və əməliyyat göstəriciləri |
 | 6. Logistics Cost Optimization | Xərc amilləri və optimallaşdırma imkanları |
 
+
+
+8. Layihə təqdimatı
+Layihənin analitik nəticələrini, əsas biznes suallarını və əldə edilən tapıntıları əhatə edən təqdimat:
+- PowerPoint Presentation
+- PDF Presentation
 ### Dashboard-a baxış
 
-📄 [Power BI Dashboard-u PDF formatında aç](PowerBI/OBA_Logistics_Dashboard.pdf)
+📄 [Power BI Dashboard-u PDF formatında aç](PowerBI/OBA_Logistika_Dashboard.pdf)
 
 İnteraktiv dashboard faylı: `PowerBI` qovluğundakı `.pbix` faylı.
 
