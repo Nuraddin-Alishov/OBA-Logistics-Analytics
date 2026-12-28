@@ -62,12 +62,13 @@ OBA-Logistics-Analytics/
 ├── PowerBI/
 │   ├── OBA_Logistika_PowerBI_Portfolio.pbix
 │   └── OBA_Logistika_Dashboard.pdf
-|
+│
 ├── Presentation/
-│   ├── OBA_Logistika_Analytics.pptx
-│   └── OBA_Logistika_Analytics.pdf
+│   ├── OBA_Logistika_Teqdimat.pptx
+│   └── OBA_Logistika_Teqdimat.pdf
 │
 └── README.md
+```
 
 ---
 
@@ -145,12 +146,6 @@ Analitik nəticələrin vizuallaşdırılması və biznes göstəricilərinin in
 | 5. Delivery & Logistics Operations | Çatdırılma və əməliyyat göstəriciləri |
 | 6. Logistics Cost Optimization | Xərc amilləri və optimallaşdırma imkanları |
 
-
-
-8. Layihə təqdimatı
-Layihənin analitik nəticələrini, əsas biznes suallarını və əldə edilən tapıntıları əhatə edən təqdimat:
-- PowerPoint Presentation
-- PDF Presentation
 ### Dashboard-a baxış
 
 📄 [Power BI Dashboard-u PDF formatında aç](PowerBI/OBA_Logistika_Dashboard.pdf)
@@ -159,7 +154,16 @@ Layihənin analitik nəticələrini, əsas biznes suallarını və əldə edilə
 
 ---
 
-## 8. Dataset haqqında
+## 8. Layihə təqdimatı
+
+Layihənin analitik nəticələrini, əsas biznes suallarını və əldə edilən tapıntıları əhatə edən təqdimat:
+
+- [PowerPoint Presentation](Presentation/OBA_Logistika_Teqdimat.pptx)
+- [PDF Presentation](Presentation/OBA_Logistika_Teqdimat.pdf)
+
+---
+
+## 9. Dataset haqqında
 
 Layihədə 36 aylıq simulyasiya edilmiş əməliyyat məlumatlarından istifadə edilmişdir.
 
@@ -178,7 +182,7 @@ df = pd.read_csv(
 
 ---
 
-## 9. Vacib qeydlər
+## 10. Vacib qeydlər
 
 - Dataset tamamilə sintetikdir və tədris məqsədilə yaradılmışdır.
 - Mağazalar, məhsullar, təchizatçılar və əməliyyat məlumatları şərtidir.
@@ -188,7 +192,7 @@ df = pd.read_csv(
 
 ---
 
-## 10. Müəllif
+## 11. Müəllif
 
 **Nuraddin Alishov**  
 Data Analyst
