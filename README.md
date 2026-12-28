@@ -139,12 +139,12 @@ Analitik nəticələrin vizuallaşdırılması və biznes göstəricilərinin in
 
 | Səhifə | Məzmun |
 |---|---|
-| 1. Executive Overview | Ümumi logistika göstəriciləri və əsas KPI-lar |
-| 2. Store & Product Efficiency | Mağaza və məhsul səviyyəsində xərc təhlili |
-| 3. Supplier & Inventory Analytics | Təchizatçı fəaliyyəti və ehtiyatların təhlili |
-| 4. Budget & Cost Control | Büdcə və faktiki xərclərin müqayisəsi |
-| 5. Delivery & Logistics Operations | Çatdırılma və əməliyyat göstəriciləri |
-| 6. Logistics Cost Optimization | Xərc amilləri və optimallaşdırma imkanları |
+| 1. İcraçı Xülasə | Ümumi logistika göstəriciləri və əsas KPI-lar |
+| 2. Mağaza və Məhsul Analitikası | Mağaza və məhsul səviyyəsində xərc təhlili |
+| 3. Təchizat və Ehtiyat Analitikası | Təchizatçı fəaliyyəti və ehtiyatların təhlili |
+| 4. Büdcə və Xərc Nəzarəti | Büdcə və faktiki xərclərin müqayisəsi |
+| 5. Çatdırılma və Logistika Əməliyyatları | Çatdırılma və əməliyyat göstəriciləri |
+| 6. Logistika Xərclərinin Optimallaşdırılması | Xərc amilləri və optimallaşdırma imkanları |
 
 ### Dashboard-a baxış
 
