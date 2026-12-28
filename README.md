@@ -158,8 +158,8 @@ Analitik nəticələrin vizuallaşdırılması və biznes göstəricilərinin in
 
 Layihənin analitik nəticələrini, əsas biznes suallarını və əldə edilən tapıntıları əhatə edən təqdimat:
 
-- [PowerPoint Presentation](Presentation/OBA_Logistika_Teqdimat.pptx)
-- [PDF Presentation](Presentation/OBA_Logistika_Teqdimat.pdf)
+- [PowerPoint Presentation](./Presentation/OBA_Logistika_Teqdimat.pptx)
+- [PDF Presentation](./Presentation/OBA_Logistika_Teqdimat.pdf)
 
 ---
 
